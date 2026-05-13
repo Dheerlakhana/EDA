@@ -1,0 +1,206 @@
+Order_ID,Customer_ID,Customer_Name,Region,Product,Category,Quantity,Sales,Profit,Discount,Payment_Mode,Order_Date
+O0001,C111,Mr. Samuel Villanueva,West,Mobile,Electronics,1,59453.26,5046.66,0.1,UPI,2024-10-06
+O0002,C153,Breanna Scott,South,Laptop,Electronics,2,17881.72,1012.71,0.2,Net Banking,2024-10-06
+O0003,C143,Douglas Floyd,North,Chair,Furniture,1,60825.19,9467.66,0.06,UPI,2025-01-25
+O0004,C148,Gary Riley,North,Tablet,Electronics,2,,3372.29,0.14,Cash,2024-03-04
+O0005,C129,William Patton,North,Desk,Furniture,10,15786.94,3399.18,0.03,Net Banking,2025-03-13
+O0006,C187,Lisa Grimes,North,Chair,Furniture,8,51036.91,7275.07,0.15,Card,2025-04-24
+O0007,C198,Ryan Mcgee,North,Keyboard,Accessories,3,37249.69,10480.12,0.11,Card,2024-06-15
+O0008,C183,Amanda Johnson,West,Laptop,Electronics,6,32392.6,9014.34,0.03,Net Banking,2024-04-18
+O0009,C174,Katherine Cannon DVM,West,Monitor,Electronics,3,21557.97,4103.39,0.1,Cash,2025-04-04
+O0010,C187,Susan Miller,West,Keyboard,Accessories,3,41007.34,2533.4,0.04,UPI,2025-02-09
+O0011,C192,Kaitlyn Reyes,North,Tablet,Electronics,7,47873.13,5402.65,0.19,Cash,2024-12-14
+O0012,C164,William Murray,South,Desk,Furniture,2,23833.26,1211.0,0.06,UPI,2025-05-12
+O0013,C100,Matthew Hodges,East,Chair,Furniture,9,48913.13,11769.85,0.06,Net Banking,2024-09-28
+O0014,C172,Mr. Ronald Anderson II,North,Laptop,Electronics,2,74363.34,19179.52,0.35,UPI,2025-03-25
+O0015,C133,Kevin Smith,West,Monitor,Electronics,2,78249.77,6372.67,0.21,Card,2024-03-25
+O0016,C128,James Adams,North,Keyboard,Accessories,5,32219.89,4618.89,0.27,Cash,2024-05-06
+O0017,C104,Sarah Cooper,East,Laptop,Electronics,10,44536.76,2306.9,0.24,UPI,2024-02-04
+O0018,C131,Vincent Cook,West,Keyboard,Accessories,5,53683.73,4459.93,0.09,Net Banking,2024-08-30
+O0019,C183,Andrew Rose,North,Keyboard,Accessories,2,8206.0,1279.27,0.17,UPI,2024-12-10
+O0020,C135,Jasmine Kirk,West,Tablet,Electronics,6,64147.1,6279.84,0.04,Card,2024-04-03
+O0021,C111,Ryan Brown,South,Mobile,Electronics,8,64737.77,4821.49,0.34,Card,2024-01-08
+O0022,C133,Aaron Evans,West,Tablet,Electronics,8,38767.99,,0.35,Cash,2024-07-18
+O0023,C169,Allison Taylor,North,Tablet,Electronics,9,53118.77,5177.72,0.19,Cash,2025-01-11
+O0024,C123,Crystal Hudson,North,Laptop,Electronics,1,46942.12,12354.23,0.2,UPI,2024-02-11
+O0025,C184,Luis Davis,East,Keyboard,Accessories,7,10030.99,1119.0,0.36,Cash,2024-08-02
+O0026,C109,Pamela Ferguson,North,Keyboard,Accessories,6,19475.53,4244.16,0.16,Net Banking,2025-01-19
+O0027,C147,Kent Lopez,East,Mobile,Electronics,2,43241.94,3594.02,0.2,Card,2024-05-05
+O0028,C170,Jeremy Peterson,East,Monitor,Electronics,9,56431.42,,0.24,UPI,2025-02-22
+O0029,C143,Jennifer Perez,South,Headphones,Accessories,5,9676.58,1822.16,0.04,Cash,2025-01-02
+O0030,C142,Cynthia Adams,South,Monitor,Electronics,5,72474.25,5296.03,0.34,Cash,2024-01-02
+O0031,C119,Brittney Sullivan,North,Headphones,Accessories,8,44358.59,2325.16,0.17,Cash,2025-04-07
+O0032,C145,Steven Hale,South,Headphones,Accessories,7,10631.92,2921.07,0.12,Card,2025-04-05
+O0033,C130,Abigail Klein,South,Mobile,Electronics,6,62519.24,9477.56,0.35,Card,2025-04-21
+O0034,C131,Rebecca Burns,East,Tablet,Electronics,1,14759.17,3624.8,0.37,Card,2025-01-11
+O0035,C129,Steven Peterson,South,Mobile,Electronics,7,69837.26,7375.4,0.34,UPI,2024-06-05
+O0036,C186,Dr. Victoria Farmer,East,Keyboard,Accessories,7,26596.83,7758.89,0.35,UPI,2024-07-23
+O0037,C140,Christopher Freeman,West,Mobile,Electronics,5,14696.14,1710.14,0.39,UPI,2025-01-08
+O0038,C192,Christopher Malone,South,Tablet,Electronics,10,15611.26,2482.41,0.02,Cash,2024-12-17
+O0039,C138,Mr. Curtis Gill MD,East,Tablet,Electronics,2,75935.52,15626.68,0.37,Net Banking,2025-04-05
+O0040,C122,Darren Reid,East,Desk,Furniture,7,55928.07,5478.72,0.22,Net Banking,2025-01-18
+O0041,C186,Heidi Mcmahon,South,Laptop,Electronics,5,23309.64,4545.29,0.17,Net Banking,2024-08-14
+O0042,C186,Gabriella Rojas,East,Headphones,Accessories,2,23061.02,4723.25,0.27,Card,2024-04-30
+O0043,C180,Jeffrey Hernandez,South,Keyboard,Accessories,3,2441.82,412.14,0.1,Net Banking,2024-07-31
+O0044,C199,Logan Patel,West,Monitor,Electronics,7,19896.76,1022.42,0.26,Card,2024-02-24
+O0045,C185,Kathy Bender,East,Headphones,Accessories,9,37431.72,10457.21,0.22,Net Banking,2024-08-25
+O0046,C181,Lindsey Jones,East,Tablet,Electronics,9,35950.13,9540.22,0.06,Net Banking,2025-03-06
+O0047,C117,Michael Allen,South,Keyboard,Accessories,5,35469.87,3852.86,0.29,Card,2024-02-11
+O0048,C153,Robin Watson,West,Tablet,Electronics,3,56660.32,8606.69,0.03,UPI,2024-04-15
+O0049,C168,Dana Porter,South,Tablet,Electronics,8,968.74,230.92,0.14,Net Banking,2024-08-02
+O0050,C159,Jacob Mora,South,Keyboard,Accessories,5,35148.96,4711.1,0.01,UPI,2024-03-25
+O0051,C133,Eric Martin,West,Tablet,Electronics,10,45369.16,9558.71,0.01,Cash,2024-01-26
+O0052,C110,Laura Marsh,West,Keyboard,Accessories,8,26484.24,3834.43,0.3,UPI,2024-05-09
+O0053,C125,Connie Chen,North,Laptop,Electronics,6,,,0.03,Card,2024-05-06
+O0054,C121,Stephanie Jones,North,Keyboard,Accessories,3,38148.1,10946.19,0.05,Card,2024-07-07
+O0055,C191,Brad Jones,South,Chair,Furniture,2,46505.44,9019.69,0.37,UPI,2025-04-27
+O0056,C105,Angela Brown,East,Keyboard,Accessories,2,55926.84,12363.45,0.12,Net Banking,2024-10-16
+O0057,C146,Linda Ballard,West,Desk,Furniture,2,40723.88,10685.7,0.14,Card,2025-05-06
+O0058,C159,Jacob Stephenson,West,Tablet,Electronics,3,58836.73,6914.53,0.39,Cash,2024-09-04
+O0059,C185,Robert Robinson,West,Desk,Furniture,4,66543.12,17993.78,0.03,Cash,2024-11-08
+O0060,C176,Paul King,East,Laptop,Electronics,8,68150.75,7021.57,0.07,UPI,2025-03-26
+O0061,C162,Andrew Berg,West,Keyboard,Accessories,2,19687.81,3716.94,0.16,UPI,2024-12-30
+O0062,C144,Heather Perez,West,Mobile,Electronics,5,18116.91,2292.72,0.28,Cash,2024-09-28
+O0063,C197,Steven Yates,South,Desk,Furniture,8,22037.86,1766.64,0.1,Card,2024-10-01
+O0064,C124,Kyle Brown,East,Keyboard,Accessories,8,22481.72,5396.78,0.24,Card,2025-03-02
+O0065,C189,Amber Richardson,South,Desk,Furniture,3,,2002.79,0.28,Net Banking,2024-05-29
+O0066,C161,Cindy Norris,North,Mobile,Electronics,1,46138.11,7387.5,0.19,UPI,2025-04-26
+O0067,C110,Michael Wood,South,Tablet,Electronics,8,6389.53,405.11,0.25,UPI,2024-06-04
+O0068,C175,Mallory Guzman,West,Tablet,Electronics,10,47892.08,11682.0,0.25,Cash,2024-06-01
+O0069,C120,Jonathan Gomez,South,Laptop,Electronics,10,76828.65,18491.45,0.04,Card,2024-02-11
+O0070,C136,James Moore,West,Mobile,Electronics,3,712.72,141.44,0.18,UPI,2024-12-27
+O0071,C128,John Douglas,South,Keyboard,Accessories,5,63132.33,13592.12,0.25,Cash,2024-10-05
+O0072,C115,Tara Jackson,West,Headphones,Accessories,2,5241.22,1041.75,0.32,Cash,2024-08-12
+O0073,C177,Amanda Mills,East,Tablet,Electronics,5,,2824.58,0.2,UPI,2024-06-14
+O0074,C134,David Fox,North,Mobile,Electronics,4,76971.93,14917.14,0.33,Card,2024-12-10
+O0075,C111,Connie Parks,West,Monitor,Electronics,9,52295.0,4987.49,0.37,Cash,2024-09-08
+O0076,C151,John Proctor,North,Tablet,Electronics,6,26024.13,2347.54,0.04,Net Banking,2024-12-05
+O0077,C184,Aaron Mcneil,West,Mobile,Electronics,6,20565.71,5000.28,0.05,Net Banking,2024-01-01
+O0078,C170,Kathleen Petty,South,Laptop,Electronics,4,41715.93,7284.57,0.25,Cash,2024-05-16
+O0079,C101,Jeffrey Torres,West,Monitor,Electronics,8,10153.37,2053.19,0.39,UPI,2024-10-09
+O0080,C190,Lauren Roberts,East,Keyboard,Accessories,2,37185.11,9595.09,0.05,Net Banking,2024-09-17
+O0081,C117,Rachel Brown,North,Monitor,Electronics,8,19876.61,2899.93,0.22,Cash,2025-03-26
+O0082,C174,Tammy Hahn,West,Tablet,Electronics,6,74772.75,19077.32,0.2,Card,2024-10-27
+O0083,C124,John Moore,South,Monitor,Electronics,9,39005.14,9389.25,0.13,Net Banking,2025-03-21
+O0084,C183,Emily Howe,South,Keyboard,Accessories,7,3969.96,898.43,0.3,Net Banking,2024-12-05
+O0085,C158,Donna Henderson,North,Laptop,Electronics,3,40432.15,10812.57,0.24,Card,2024-09-26
+O0086,C142,Elizabeth Mccullough,West,Tablet,Electronics,3,6448.85,749.72,0.31,Cash,2024-02-11
+O0087,C111,Sheila Haley,West,Monitor,Electronics,9,3353.98,696.92,0.03,UPI,2025-01-17
+O0088,C147,Sarah Harper,West,Mobile,Electronics,8,13726.0,785.63,0.12,Card,2024-07-02
+O0089,C179,John Shepherd,South,Keyboard,Accessories,9,33258.11,3159.99,0.27,Net Banking,2024-07-14
+O0090,C136,Cody Gonzalez,South,Headphones,Accessories,4,,4230.15,0.1,UPI,2025-04-06
+O0091,C125,Rachel Anderson,West,Monitor,Electronics,6,79018.31,22955.39,0.12,Net Banking,2024-06-03
+O0092,C184,Michelle Warren,West,Mobile,Electronics,4,30818.46,,0.14,Cash,2025-02-28
+O0093,C136,Megan Lloyd,South,Laptop,Electronics,10,69272.86,20324.71,0.31,Cash,2025-03-02
+O0094,C112,Amanda Jacobson,North,Keyboard,Accessories,4,49860.85,11479.57,0.27,Cash,2024-11-17
+O0095,C125,Crystal Gordon,South,Monitor,Electronics,1,46576.12,3378.32,0.29,Cash,2024-03-30
+O0096,C114,Brandon Sullivan,West,Chair,Furniture,3,20929.12,3567.62,0.33,UPI,2024-06-22
+O0097,C111,Sheryl Smith,West,Headphones,Accessories,4,68881.18,20318.95,0.29,UPI,2024-07-06
+O0098,C147,Stacy Soto,North,Chair,Furniture,9,10325.3,2449.71,0.15,Card,2024-11-22
+O0099,C159,Amy Douglas,East,Monitor,Electronics,1,49753.98,6567.6,0.38,Net Banking,2024-11-21
+O0100,C117,Miss Jennifer Tran,West,Mobile,Electronics,3,4105.07,1227.34,0.01,Net Banking,2024-10-02
+O0101,C178,Robert Hall,West,Desk,Furniture,9,33820.58,2997.54,0.3,Cash,2024-09-07
+O0102,C169,Amber Perez,East,Laptop,Electronics,6,17772.94,1937.75,0.18,UPI,2024-07-07
+O0103,C181,Patricia Gilbert,North,Tablet,Electronics,5,15589.78,4084.65,0.05,UPI,2024-11-24
+O0104,C127,Alexander Robinson,South,Desk,Furniture,4,79111.26,8014.08,0.31,Cash,2024-10-27
+O0105,C114,Steven Williams,North,Headphones,Accessories,10,725.43,62.51,0.34,Card,2024-03-30
+O0106,C153,Penny Cross,North,Laptop,Electronics,6,63303.78,8289.18,0.1,UPI,2025-01-14
+O0107,C193,Jacqueline Green,East,Monitor,Electronics,8,62352.35,4817.56,0.21,Net Banking,2024-01-23
+O0108,C109,Haley Smith,North,Laptop,Electronics,1,79887.65,12507.88,0.34,Cash,2024-08-15
+O0109,C167,Ronnie Doyle,East,Headphones,Accessories,2,10532.23,2067.91,0.25,Net Banking,2024-11-01
+O0110,C127,Gabriel Curtis,West,Tablet,Electronics,2,63551.14,13579.5,0.05,Net Banking,2025-03-19
+O0111,C132,Mackenzie Perez,East,Keyboard,Accessories,7,27445.06,4226.47,0.18,Card,2024-12-06
+O0112,C171,Sarah Green,North,Monitor,Electronics,2,7752.37,1224.64,0.03,Cash,2024-03-07
+O0113,C136,Alan Carter,East,Mobile,Electronics,7,28611.05,6797.16,0.27,Cash,2025-05-10
+O0114,C147,Alicia Meyer,North,Mobile,Electronics,10,40839.3,6965.03,0.06,Cash,2024-10-11
+O0115,C177,Mark Johnson,East,Keyboard,Accessories,7,67689.84,17234.29,0.39,UPI,2024-01-14
+O0116,C184,Christine Howe,West,Headphones,Accessories,5,,7606.74,0.12,UPI,2024-10-16
+O0117,C192,Robert Obrien,East,Headphones,Accessories,1,7794.74,1122.82,0.21,UPI,2024-06-08
+O0118,C177,Stephanie Davis,West,Laptop,Electronics,3,13014.09,2843.48,0.25,Net Banking,2024-09-05
+O0119,C167,Eric Lee,East,Chair,Furniture,4,60517.98,9530.28,0.05,UPI,2024-09-06
+O0120,C132,Kevin Johnson,East,Keyboard,Accessories,7,78763.43,7963.44,0.02,Cash,2025-01-26
+O0121,C185,Tanya Morris,East,Mobile,Electronics,1,40042.13,3295.32,0.17,UPI,2024-10-13
+O0122,C190,Michael Baker,West,Tablet,Electronics,1,35179.46,2443.76,0.18,Cash,2024-07-26
+O0123,C146,Jasmine Davis,North,Mobile,Electronics,7,2158.1,540.24,0.13,Net Banking,2025-04-15
+O0124,C142,Jesse Vega,South,Mobile,Electronics,4,35136.28,2447.66,0.16,UPI,2024-04-23
+O0125,C118,Maria Davis,South,Mobile,Electronics,9,41041.19,5636.75,0.36,UPI,2025-02-21
+O0126,C180,Michael Jones,West,Headphones,Accessories,5,16183.11,3884.82,0.24,Net Banking,2025-01-30
+O0127,C108,Connie Campbell,West,Monitor,Electronics,10,51617.85,6751.72,0.39,Net Banking,2024-08-13
+O0128,C136,Sara Diaz,North,Chair,Furniture,5,47517.87,,0.14,UPI,2024-07-07
+O0129,C183,Alan Garcia,South,Tablet,Electronics,8,,10946.93,0.38,Cash,2024-10-19
+O0130,C110,Mary Johnson,South,Monitor,Electronics,9,12493.46,947.95,0.02,UPI,2024-12-31
+O0131,C152,Veronica Jones,East,Keyboard,Accessories,8,79283.39,16051.03,0.21,UPI,2024-07-17
+O0132,C177,Rhonda Riley,South,Desk,Furniture,2,26710.42,3916.84,0.22,Cash,2025-05-08
+O0133,C176,Michael Cowan,North,Mobile,Electronics,10,53257.16,6793.37,0.37,Cash,2024-03-07
+O0134,C111,Jonathan Wong,West,Tablet,Electronics,6,65148.19,16758.7,0.27,Cash,2024-09-26
+O0135,C119,Bobby Sawyer,North,Laptop,Electronics,6,25054.85,3393.26,0.38,Cash,2024-03-11
+O0136,C179,Melissa Brandt,South,Mobile,Electronics,9,,16738.7,0.33,Net Banking,2025-01-27
+O0137,C152,Melvin Davila,East,Headphones,Accessories,3,14877.25,3067.47,0.28,Card,2024-01-23
+O0138,C160,Jason Morales,South,Monitor,Electronics,10,23151.77,3755.96,0.3,Cash,2025-02-18
+O0139,C177,Jacob Ray,South,Monitor,Electronics,8,61670.36,10837.13,0.31,Cash,2024-04-12
+O0140,C110,Patrick Randall,South,Laptop,Electronics,8,69992.3,5294.74,0.22,Cash,2024-05-25
+O0141,C103,Lori Butler,West,Monitor,Electronics,9,12214.22,3500.64,0.17,UPI,2024-06-27
+O0142,C191,Donald Ray,East,Tablet,Electronics,9,30229.94,2128.23,0.15,Card,2024-02-20
+O0143,C178,Tonya Parker,North,Headphones,Accessories,1,23306.91,5221.17,0.33,UPI,2024-08-17
+O0144,C136,William Jones,South,Laptop,Electronics,5,17644.55,5029.69,0.06,Cash,2025-02-01
+O0145,C176,Tina Parrish,North,Mobile,Electronics,1,19455.94,4002.14,0.26,Card,2024-09-12
+O0146,C167,Joel Hodge,East,Headphones,Accessories,5,34624.49,3813.58,0.25,UPI,2024-02-13
+O0147,C108,Anita Carpenter,East,Laptop,Electronics,7,69929.85,10260.13,0.02,Card,2024-07-01
+O0148,C199,Jackson Hunter,West,Mobile,Electronics,10,58947.37,3600.74,0.13,Net Banking,2024-03-30
+O0149,C105,Tara Brown MD,East,Headphones,Accessories,3,5516.49,,0.31,Cash,2024-04-12
+O0150,C183,Jesse Smith,East,Tablet,Electronics,9,38135.28,8074.2,0.01,Cash,2024-01-25
+O0151,C163,Mr. Mark Hansen,West,Mobile,Electronics,6,35237.63,5635.7,0.16,Cash,2024-04-05
+O0152,C113,Mark Reilly,North,Chair,Furniture,2,58302.97,11696.35,0.03,Cash,2024-06-13
+O0153,C145,Rebecca Myers,West,Chair,Furniture,5,35950.3,3295.25,0.29,Cash,2025-01-07
+O0154,C118,Joanna Mcmillan,West,Laptop,Electronics,2,53859.12,9601.55,0.16,UPI,2024-01-16
+O0155,C186,Marcus Brewer,West,Headphones,Accessories,2,19261.63,,0.26,Cash,2024-03-19
+O0156,C114,Amber Garcia,North,Desk,Furniture,8,61165.22,11154.39,0.23,Card,2024-05-07
+O0157,C136,Robin Griffin,West,Monitor,Electronics,9,31265.5,3609.42,0.22,Card,2024-11-09
+O0158,C140,Terry Wagner,East,Mobile,Electronics,3,68299.69,18759.86,0.18,UPI,2024-12-15
+O0159,C128,Frank Berry,North,Chair,Furniture,5,68183.28,19216.17,0.28,Card,2024-09-17
+O0160,C116,Shannon Hughes,North,Headphones,Accessories,4,63334.66,11938.92,0.01,UPI,2024-10-09
+O0161,C116,Daniel Scott,East,Chair,Furniture,7,79967.81,14508.07,0.29,UPI,2024-02-07
+O0162,C198,Mary Cantu,South,Monitor,Electronics,8,54568.66,14705.71,0.14,Net Banking,2024-04-03
+O0163,C166,Jacqueline Page,East,Laptop,Electronics,2,41689.12,3772.52,0.12,UPI,2025-04-30
+O0164,C182,Mr. Jesus Davis,South,Chair,Furniture,4,50987.04,4144.87,0.22,Card,2024-09-14
+O0165,C110,Valerie Simon,North,Headphones,Accessories,10,57790.31,15062.03,0.24,Cash,2024-01-15
+O0166,C138,Stephanie Moore,West,Keyboard,Accessories,10,33618.65,5866.77,0.26,Card,2025-05-04
+O0167,C177,Gina Robinson,South,Tablet,Electronics,5,36556.76,3272.57,0.28,Cash,2024-06-23
+O0168,C115,Michelle Rodriguez,East,Desk,Furniture,6,78042.24,11131.56,0.05,Net Banking,2024-08-26
+O0169,C120,Jennifer Pena,East,Keyboard,Accessories,3,8196.53,1197.0,0.12,Cash,2025-03-19
+O0170,C150,Donald West,West,Keyboard,Accessories,3,40112.11,,0.21,Card,2025-04-28
+O0171,C136,Cheryl Davis,North,Keyboard,Accessories,10,28555.16,4960.7,0.02,UPI,2024-08-28
+O0172,C171,Nicholas Brown,South,Tablet,Electronics,3,70655.23,17025.38,0.29,Cash,2024-10-18
+O0173,C115,Melanie May,South,Chair,Furniture,2,31214.73,5851.65,0.18,UPI,2024-11-08
+O0174,C151,Michael Harris,North,Tablet,Electronics,6,63694.33,18136.14,0.14,UPI,2024-09-17
+O0175,C141,Nicole Schneider,East,Laptop,Electronics,3,57230.55,10291.95,0.32,Card,2024-03-12
+O0176,C172,Donald Nunez,East,Tablet,Electronics,10,59275.89,7948.5,0.12,Net Banking,2024-12-28
+O0177,C188,Victoria Byrd,North,Laptop,Electronics,6,26833.55,4135.99,0.04,Net Banking,2025-03-22
+O0178,C199,Christine Bell,West,Chair,Furniture,10,46421.93,9093.17,0.29,Card,2024-11-13
+O0179,C188,Reginald Holland,South,Keyboard,Accessories,1,46019.34,4495.91,0.28,Net Banking,2024-07-30
+O0180,C140,Lauren Stevens,South,Monitor,Electronics,1,56609.13,10768.28,0.21,Net Banking,2024-07-11
+O0181,C161,Kathleen Bowen,South,Desk,Furniture,9,28665.82,6599.76,0.31,Card,2024-11-08
+O0182,C190,Robert Rocha,West,Chair,Furniture,9,24230.68,7161.74,0.38,Cash,2024-12-19
+O0183,C148,Kenneth Ellison,West,Monitor,Electronics,6,45058.76,10382.26,0.37,Cash,2024-10-05
+O0184,C161,Michele Mcdonald,South,Headphones,Accessories,5,3844.29,268.17,0.38,Card,2025-01-17
+O0185,C167,Deborah Briggs,South,Chair,Furniture,9,55845.62,11388.0,0.05,Card,2024-12-08
+O0186,C120,James Miller,West,Laptop,Electronics,2,33357.46,,0.29,Net Banking,2024-10-08
+O0187,C173,Michelle Greer,South,Monitor,Electronics,4,60594.93,7353.43,0.11,UPI,2024-11-29
+O0188,C123,Christy Church,East,Headphones,Accessories,7,70638.48,19772.33,0.07,UPI,2024-09-10
+O0189,C167,Frank Dennis,West,Laptop,Electronics,5,45652.97,13501.8,0.04,Card,2024-10-05
+O0190,C101,Ryan Rogers,East,Monitor,Electronics,5,15828.51,1434.44,0.05,Cash,2024-04-05
+O0191,C185,Adrian Hall,North,Keyboard,Accessories,3,49070.88,7427.99,0.26,Card,2024-07-24
+O0192,C142,Jeanne Foley,East,Headphones,Accessories,8,26226.33,3021.18,0.1,UPI,2025-05-03
+O0193,C190,Tommy Shelton,East,Chair,Furniture,6,55575.1,4421.34,0.02,UPI,2024-09-14
+O0194,C147,Justin Soto,West,Chair,Furniture,6,49362.72,4116.47,0.09,Net Banking,2024-11-06
+O0195,C109,Danielle Castaneda,North,Keyboard,Accessories,4,54587.18,13474.45,0.24,UPI,2024-07-04
+O0196,C174,Elizabeth Carlson,West,Keyboard,Accessories,10,43164.48,11379.09,0.07,UPI,2025-01-02
+O0197,C139,Valerie Ellis,North,Monitor,Electronics,1,36547.87,6001.15,0.21,Net Banking,2025-02-17
+O0198,C108,Rachel Small,West,Chair,Furniture,1,59791.46,3666.56,0.23,UPI,2024-01-31
+O0199,C148,Carla Rivera,West,Chair,Furniture,7,14808.52,3115.43,0.05,Net Banking,2024-07-10
+O0200,C168,Jonathan West,West,Tablet,Electronics,2,54777.06,10124.17,0.26,Card,2024-04-01
+O0001,C111,Mr. Samuel Villanueva,West,Mobile,Electronics,1,59453.26,5046.66,0.1,UPI,2024-10-06
+O0002,C153,Breanna Scott,South,Laptop,Electronics,2,17881.72,1012.71,0.2,Net Banking,2024-10-06
+O0003,C143,Douglas Floyd,North,Chair,Furniture,1,60825.19,9467.66,0.06,UPI,2025-01-25
+O0004,C148,Gary Riley,North,Tablet,Electronics,2,,3372.29,0.14,Cash,2024-03-04
+O0005,C129,William Patton,North,Desk,Furniture,10,15786.94,3399.18,0.03,Net Banking,2025-03-13
